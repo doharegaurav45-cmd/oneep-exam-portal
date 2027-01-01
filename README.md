@@ -13,7 +13,7 @@ A self-contained, web-based Computer-Based Test (CBT) simulation built for **CD1
 
 | Role | Name | GitHub Handle |
 | :--- | :--- | :--- |
-| Software Architect / Lead | Jayant | `@` |
+| Software Architect / Lead | Jayant | `@jayant20mishra` |
 | Frontend Developer | Dinesh Meena | `@DineshMeena-Mungda` |
 | Backend Developer | Jaivik | `@Jaivik989` |
 | DevOps Engineer | Gaurav Dohare | `@doharegaurav45-cmd` |
